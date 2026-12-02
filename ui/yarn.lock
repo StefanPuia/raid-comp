@@ -1575,10 +1575,15 @@ detect-libc@^2.0.3, detect-libc@^2.1.2:
   resolved "https://registry.yarnpkg.com/detect-libc/-/detect-libc-2.1.2.tgz#689c5dcdc1900ef5583a4cb9f6d7b473742074ad"
   integrity sha512-Btj2BOOO83o3WyH59e8MgXsxEQVcarkUOpEYrubB0urwnN10yQ364rsiByU11nZlqWYZm05i/of7io4mzihBtQ==
 
-devalue@^5.9.2, devalue@^5.9.4:
+devalue@^5.9.4:
   version "5.9.4"
   resolved "https://registry.yarnpkg.com/devalue/-/devalue-5.9.4.tgz#f6ccb639568f50233936c8c48b92a690cfb22c34"
   integrity sha512-sPAT4pztbu6586/hrhOnMKS17IJrvg12mXiSPSS3W5qDeN2RGgvZ0diZCm31dBbnevfVmujNO3IM2wrS4Y2Rhg==
+
+devalue@^6.0.4:
+  version "6.0.4"
+  resolved "https://registry.yarnpkg.com/devalue/-/devalue-6.0.4.tgz#9843a39e2a1ec7df5af1f205790a5a768ec82c19"
+  integrity sha512-8L3d5HaKt6/wnWKRtwmJu7qrLM6YiGb6mxktIFfgjQzQzIAR5vAZdHioZv/252Pp4SN/xu47oxe7RlwoZzWTTA==
 
 devtools-protocol@0.0.1182435:
   version "0.0.1182435"
@@ -2380,18 +2385,6 @@ mime-types@^2.1.35:
   dependencies:
     mime-db "1.52.0"
 
-miniflare@5.20261123.0-beta:
-  version "5.20261123.0-beta"
-  resolved "https://registry.yarnpkg.com/miniflare/-/miniflare-5.20261123.0-beta.tgz#c84d716c51098b2990899ed4fae9612961d8aa9b"
-  integrity sha512-ObCOK12WQjUw2yWJH8olMzDSkXaj8xlmZkfJp0MU7y/gnvfv9cBGj9o075ywFeBCBoKopRy8J9Ci3Sh4cquoxg==
-  dependencies:
-    "@cspotcode/source-map-support" "0.8.1"
-    sharp "0.35.5"
-    undici "7.30.2"
-    workerd "1.20261123.1"
-    ws "8.21.0"
-    youch "4.1.0-beta.10"
-
 miniflare@5.20261123.1-beta:
   version "5.20261123.1-beta"
   resolved "https://registry.yarnpkg.com/miniflare/-/miniflare-5.20261123.1-beta.tgz#c4aecd703930527fb6701c34f3f47a1627e18e66"
@@ -2808,9 +2801,9 @@ svelte-turnstile@0.11.0:
     turnstile-types "^1.2.3"
 
 svelte@^5.57.2:
-  version "5.59.1"
-  resolved "https://registry.yarnpkg.com/svelte/-/svelte-5.59.1.tgz#4bbc4341e76021dcbf215012c6d97b779d0c3ce4"
-  integrity sha512-ADG20W/jYSQut/79AavRRfbXQYebFKMVWT/xAbjVVZfZA4XzIoFfcpanEfYTyN+uWQUaPP+nstFx4qVKwEVnQQ==
+  version "5.60.0"
+  resolved "https://registry.yarnpkg.com/svelte/-/svelte-5.60.0.tgz#6a3de3c37e50bb1ebc74c2778a0f40ed6f1759c0"
+  integrity sha512-bDTfmx+ShVS/q+spRLZ5DEHGzdOivIMlWzapnDO/SonFmL5QhRPhs6E/RsnkIyjLYwFCctXlre0uFLFUQGoKmQ==
   dependencies:
     "@jridgewell/remapping" "^2.3.5"
     "@jridgewell/sourcemap-codec" "^1.6.0"
@@ -2820,7 +2813,7 @@ svelte@^5.57.2:
     aria-query "5.3.1"
     axobject-query "^4.1.0"
     clsx "^2.1.1"
-    devalue "^5.9.2"
+    devalue "^6.0.4"
     esm-env "^1.2.1"
     esrap "^2.4.2"
     is-reference "^3.0.3"
@@ -2996,27 +2989,6 @@ workerd@1.20261123.1:
     "@cloudflare/workerd-linux-64" "1.20261123.1"
     "@cloudflare/workerd-linux-arm64" "1.20261123.1"
     "@cloudflare/workerd-windows-64" "1.20261123.1"
-
-wrangler@4.167.0:
-  version "4.167.0"
-  resolved "https://registry.yarnpkg.com/wrangler/-/wrangler-4.167.0.tgz#7f2e3898862329a097e974cc28b7c0c4d62752ae"
-  integrity sha512-9P1rSUpjH96RSIEntUjkycglR5m3WcwwYRjPqbf9VN83Wizhk5s7J+Q3g5eUZGGTgtPhv763KZ4hw3jFnUjlTg==
-  dependencies:
-    "@cloudflare/kv-asset-handler" "0.5.1"
-    "@cloudflare/unenv-preset" "2.16.2"
-    "@cloudflare/workers-utils" "0.57.0"
-    "@cspotcode/source-map-support" "0.8.1"
-    "@types/yargs" "17.0.24"
-    cloudflare "5.2.0"
-    devtools-protocol "0.0.1182435"
-    esbuild "0.28.2"
-    miniflare "5.20261123.0-beta"
-    path-to-regexp "6.3.0"
-    undici "7.30.2"
-    unenv "2.0.0-rc.24"
-    workerd "1.20261123.1"
-  optionalDependencies:
-    fsevents "2.3.3"
 
 wrangler@4.168.0:
   version "4.168.0"
